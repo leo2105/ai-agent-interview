@@ -1,0 +1,22 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+
+# LangGraph / LangChain
+langgraph==0.2.60
+langchain==0.3.13
+langchain-aws==0.2.9
+langchain-community==0.3.13
+
+# RAG / Vector Store
+faiss-cpu==1.9.0.post1
+pypdf==5.1.0
+
+# Stock data
+yfinance
+
+# Observability
+langfuse==2.57.3
+
+# HTTP client (for downloading PDFs)
+httpx==0.28.1
