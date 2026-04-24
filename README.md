@@ -147,5 +147,10 @@ curl -X POST http://localhost:8080/invocations \
 
 ```bash
 cd $PROJECT_ROOT/infra
-terraform destroy -auto-approve
+terraform destroy
+```
+
+Also to delete the ECR repository:
+```bash
+aws ecr delete-repository --repository-name stock-agent-runtime --force --region us-east-1
 ```
